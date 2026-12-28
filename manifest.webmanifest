@@ -1,1 +1,26 @@
-{"name":"Путёвка · Учёт топлива","short_name":"Путёвка","start_url":"./index.html","display":"standalone","background_color":"#0b1220","theme_color":"#101a2b","lang":"ru","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
+{
+  "name": "Путёвка · Учёт топлива",
+  "short_name": "Путёвка",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#101a2b",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "id": "putevka-fuel-log",
+  "description": "Учёт топлива, пробега и путевых листов. Автоматические расчёты, история и статистика.",
+  "dir": "ltr",
+  "scope": "\t./",
+  "orientation": "any",
+  "categories": [
+    "business",
+    "cars"
+  ]
+}
